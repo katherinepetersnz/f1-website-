@@ -1,0 +1,134 @@
+id,name,team,nationality,position,points,year
+1,Lewis Hamilton,Mercedes,GBR,1,347,2020
+2,Valtteri Bottas,Mercedes,FIN,2,223,2020
+3,Max Verstappen,Red Bull Racing Honda,NED,3,214,2020
+4,Sergio Perez,Racing Point BWT Mercedes,MEX,4,125,2020
+5,Daniel Ricciardo,Renault,AUS,5,119,2020
+6,Carlos Sainz,McLaren Renault,ESP,6,105,2020
+7,Alexander Albon,Red Bull Racing Honda,THA,7,105,2020
+8,Charles Leclerc,Ferrari,MON,8,98,2020
+9,Lando Norris,McLaren Renault,GBR,9,97,2020
+10,Pierre Gasly,AlphaTauri Honda,FRA,10,75,2020
+11,Lance Stroll,Racing Point BWT Mercedes,CAN,11,75,2020
+12,Esteban Ocon,Renault,FRA,12,62,2020
+13,Sebastian Vettel,Ferrari,GER,13,33,2020
+14,Daniil Kvyat,AlphaTauri Honda,RUS,14,32,2020
+15,Nico Hulkenberg,Racing Point BWT Mercedes,GER,15,10,2020
+16,Kimi Räikkönen,Alfa Romeo Racing Ferrari,FIN,16,4,2020
+17,Antonio Giovinazzi,Alfa Romeo Racing Ferrari,ITA,17,4,2020
+18,George Russell,Williams Mercedes,GBR,18,3,2020
+19,Romain Grosjean,Haas Ferrari,FRA,19,2,2020
+20,Kevin Magnussen,Haas Ferrari,DEN,20,1,2020
+21,Nicholas Latifi,Williams Mercedes,CAN,21,0,2020
+22,Jack Aitken,Williams Mercedes,GBR,22,0,2020
+23,Pietro Fittipaldi,Haas Ferrari,BRA,23,0,2020
+24,Max Verstappen,Red Bull Racing Honda,NED,1,395.5,2021
+25,Lewis Hamilton,Mercedes,GBR,2,387.5,2021
+26,Valtteri Bottas,Mercedes,FIN,3,226,2021
+27,Sergio Perez,Red Bull Racing Honda,MEX,4,190,2021
+28,Carlos Sainz,Ferrari,ESP,5,164.5,2021
+29,Lando Norris,McLaren Mercedes,GBR,6,160,2021
+30,Charles Leclerc,Ferrari,MON,7,159,2021
+31,Daniel Ricciardo,McLaren Mercedes,AUS,8,115,2021
+32,Pierre Gasly,AlphaTauri Honda,FRA,9,110,2021
+33,Fernando Alonso,Alpine Renault,ESP,10,81,2021
+34,Esteban Ocon,Alpine Renault,FRA,11,74,2021
+35,Sebastian Vettel,Aston Martin Mercedes,GER,12,43,2021
+36,Lance Stroll,Aston Martin Mercedes,CAN,13,34,2021
+37,Yuki Tsunoda,AlphaTauri Honda,JPN,14,32,2021
+38,George Russell,Williams Mercedes,GBR,15,16,2021
+39,Kimi Räikkönen,Alfa Romeo Racing Ferrari,FIN,16,10,2021
+40,Nicholas Latifi,Williams Mercedes,CAN,17,7,2021
+41,Antonio Giovinazzi,Alfa Romeo Racing Ferrari,ITA,18,3,2021
+42,Mick Schumacher,Haas Ferrari,GER,19,0,2021
+43,Robert Kubica,Alfa Romeo Racing Ferrari,POL,20,0,2021
+44,Nikita Mazepin,Haas Ferrari,RAF,21,0,2021
+45,Max Verstappen,Red Bull Racing RBPT,NED,1,454,2022
+46,Charles Leclerc,Ferrari,MON,2,308,2022
+47,Sergio Perez,Red Bull Racing RBPT,MEX,3,305,2022
+48,George Russell,Mercedes,GBR,4,275,2022
+49,Carlos Sainz,Ferrari,ESP,5,246,2022
+50,Lewis Hamilton,Mercedes,GBR,6,240,2022
+51,Lando Norris,McLaren Mercedes,GBR,7,122,2022
+52,Esteban Ocon,Alpine Renault,FRA,8,92,2022
+53,Fernando Alonso,Alpine Renault,ESP,9,81,2022
+54,Valtteri Bottas,Alfa Romeo Ferrari,FIN,10,49,2022
+55,Daniel Ricciardo,McLaren Mercedes,AUS,11,37,2022
+56,Sebastian Vettel,Aston Martin Aramco Mercedes,GER,12,37,2022
+57,Kevin Magnussen,Haas Ferrari,DEN,13,25,2022
+58,Pierre Gasly,AlphaTauri RBPT,FRA,14,23,2022
+59,Lance Stroll,Aston Martin Aramco Mercedes,CAN,15,18,2022
+60,Mick Schumacher,Haas Ferrari,GER,16,12,2022
+61,Yuki Tsunoda,AlphaTauri RBPT,JPN,17,12,2022
+62,Zhou Guanyu,Alfa Romeo Ferrari,CHN,18,6,2022
+63,Alexander Albon,Williams Mercedes,THA,19,4,2022
+64,Nicholas Latifi,Williams Mercedes,CAN,20,2,2022
+65,Nyck De Vries,Williams Mercedes,NED,21,2,2022
+66,Nico Hulkenberg,Aston Martin Aramco Mercedes,GER,22,0,2022
+67,Max Verstappen,Red Bull Racing Honda RBPT,NED,1,575,2023
+68,Sergio Perez,Red Bull Racing Honda RBPT,MEX,2,285,2023
+69,Lewis Hamilton,Mercedes,GBR,3,234,2023
+70,Fernando Alonso,Aston Martin Aramco Mercedes,ESP,4,206,2023
+71,Charles Leclerc,Ferrari,MON,5,206,2023
+72,Lando Norris,McLaren Mercedes,GBR,6,205,2023
+73,Carlos Sainz,Ferrari,ESP,7,200,2023
+74,George Russell,Mercedes,GBR,8,175,2023
+75,Oscar Piastri,McLaren Mercedes,AUS,9,97,2023
+76,Lance Stroll,Aston Martin Aramco Mercedes,CAN,10,74,2023
+77,Pierre Gasly,Alpine Renault,FRA,11,62,2023
+78,Esteban Ocon,Alpine Renault,FRA,12,58,2023
+79,Alexander Albon,Williams Mercedes,THA,13,27,2023
+80,Yuki Tsunoda,AlphaTauri Honda RBPT,JPN,14,17,2023
+81,Valtteri Bottas,Alfa Romeo Ferrari,FIN,15,10,2023
+82,Nico Hulkenberg,Haas Ferrari,GER,16,9,2023
+83,Daniel Ricciardo,AlphaTauri Honda RBPT,AUS,17,6,2023
+84,Zhou Guanyu,Alfa Romeo Ferrari,CHN,18,6,2023
+85,Kevin Magnussen,Haas Ferrari,DEN,19,3,2023
+86,Liam Lawson,AlphaTauri Honda RBPT,NZL,20,2,2023
+87,Logan Sargeant,Williams Mercedes,USA,21,1,2023
+88,Nyck De Vries,AlphaTauri Honda RBPT,NED,22,0,2023
+89,Max Verstappen,Red Bull Racing Honda RBPT,NED,1,437,2024
+90,Lando Norris,McLaren Mercedes,GBR,2,374,2024
+91,Charles Leclerc,Ferrari,MON,3,356,2024
+92,Oscar Piastri,McLaren Mercedes,AUS,4,292,2024
+93,Carlos Sainz,Ferrari,ESP,5,290,2024
+94,George Russell,Mercedes,GBR,6,245,2024
+95,Lewis Hamilton,Mercedes,GBR,7,223,2024
+96,Sergio Perez,Red Bull Racing Honda RBPT,MEX,8,152,2024
+97,Fernando Alonso,Aston Martin Aramco Mercedes,ESP,9,70,2024
+98,Pierre Gasly,Alpine Renault,FRA,10,42,2024
+99,Nico Hulkenberg,Haas Ferrari,GER,11,41,2024
+100,Yuki Tsunoda,RB Honda RBPT,JPN,12,30,2024
+101,Lance Stroll,Aston Martin Aramco Mercedes,CAN,13,24,2024
+102,Esteban Ocon,Alpine Renault,FRA,14,23,2024
+103,Kevin Magnussen,Haas Ferrari,DEN,15,16,2024
+104,Alexander Albon,Williams Mercedes,THA,16,12,2024
+105,Daniel Ricciardo,RB Honda RBPT,AUS,17,12,2024
+106,Oliver Bearman,Haas Ferrari,GBR,18,7,2024
+107,Franco Colapinto,Williams Mercedes,ARG,19,5,2024
+108,Zhou Guanyu,Kick Sauber Ferrari,CHN,20,4,2024
+109,Liam Lawson,RB Honda RBPT,NZL,21,4,2024
+110,Valtteri Bottas,Kick Sauber Ferrari,FIN,22,0,2024
+111,Logan Sargeant,Williams Mercedes,USA,23,0,2024
+112,Jack Doohan,Alpine Renault,AUS,24,0,2024
+113,Oscar Piastri,McLaren,AUS,1,216,2025
+114,Lando Norris,McLaren,GBR,2,201,2025
+115,Max Verstappen,Red Bull Racing,NED,3,155,2025
+116,George Russell,Mercedes,GBR,4,146,2025
+117,Charles Leclerc,Ferrari,MON,5,119,2025
+118,Lewis Hamilton,Ferrari,GBR,6,91,2025
+119,Kimi Antonelli,Mercedes,ITA,7,63,2025
+120,Alexander Albon,Williams,THA,8,42,2025
+121,Esteban Ocon,Haas,FRA,9,23,2025
+122,Nico Hulkenberg,Kick Sauber,GER,10,22,2025
+123,Isack Hadjar,Racing Bulls,FRA,11,21,2025
+124,Lance Stroll,Aston Martin,CAN,12,14,2025
+125,Fernando Alonso,Aston Martin,ESP,13,14,2025
+126,Carlos Sainz,Williams,ESP,14,13,2025
+127,Liam Lawson,Racing Bulls,NZL,15,12,2025
+128,Pierre Gasly,Alpine,FRA,16,11,2025
+129,Yuki Tsunoda,Red Bull Racing,JPN,17,10,2025
+130,Oliver Bearman,Haas,GBR,18,6,2025
+131,Gabriel Bortoleto,Kick Sauber,BRA,19,4,2025
+132,Franco Colapinto,Alpine,ARG,20,0,2025
+133,Jack Doohan,Alpine,AUS,21,0,2025

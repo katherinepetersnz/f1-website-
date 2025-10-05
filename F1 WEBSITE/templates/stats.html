@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+
+{% block title %}
+  {% if category == "drivers" %}
+    F1 Stats - Drivers
+  {% elif category == "teams" %}
+    F1 Stats - Teams
+  {% else %}
+    F1 Stats
+  {% endif %}
+{% endblock %}
+
+{% block main %}
+  <h1>{{ title }}</h1>
+
+  {% if category == "drivers" %}
+    <table class="full_table">
+      <thead>
+        <tr>
+          <th>First Name</th>
+          <th>Last Name</th>
+          <th>Team</th>
+         <th>Nationality</th>
+         <th>Position</th>
+          <th>Points</th>
+          <th>Year</th>
+       </tr>
+     </thead>
+      <tbody>
+        {% for row in data %}
+          <tr>
+            <td>{{ row[0] }}</td>  <!-- first name -->
+            <td>{{ row[1] }}</td>  <!-- last name -->
+            <td>{{ row[2] }}</td>
+            <td>{{ row[3] }}</td>
+            <td>{{ row[4] }}</td>
+            <td>{{ row[5] }}</td>
+            <td>{{ row[6] }}</td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+
+  {% elif category == "teams" %}
+    <div class="teams-grid">
+      {% for team in data %}
+        <div class="team-card">
+          {{ team }}
+        </div>
+      {% endfor %}
+    </div>
+  {% endif %}
+
+{% endblock %}
+
